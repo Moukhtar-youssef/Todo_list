@@ -1,26 +1,20 @@
 {
   "compilerOptions": {
-    "lib": ["DOM", "ES2020"],
+    // General
     "jsx": "preserve",
-    "target": "ES2020",
-    "noEmit": true,
-    "skipLibCheck": true,
     "jsxImportSource": "solid-js",
-    "useDefineForClassFields": true,
+    "target": "ESNext",
 
-    /* modules */
+    // Modules
+    "allowSyntheticDefaultImports": true,
+    "esModuleInterop": true,
+    "isolatedModules": true,
     "module": "ESNext",
-    "moduleDetection": "force",
     "moduleResolution": "bundler",
-    "verbatimModuleSyntax": true,
-    "resolveJsonModule": true,
-    "allowImportingTsExtensions": true,
-    "noUncheckedSideEffectImports": true,
+    "noEmit": true,
 
-    /* type checking */
+    // Type Checking & Safety
     "strict": true,
-    "noUnusedLocals": true,
-    "noUnusedParameters": true
-  },
-  "include": ["src"]
+    "types": ["vite/client"]
+  }
 }
