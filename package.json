@@ -7,7 +7,8 @@
     "start": "vite",
     "dev": "vite",
     "build": "vite build",
-    "serve": "vite preview"
+    "serve": "vite preview",
+    "deploy": "gh-pages -d dist"
   },
   "license": "MIT",
   "devDependencies": {
@@ -19,6 +20,7 @@
     "vite-plugin-solid": "^2.11.8"
   },
   "dependencies": {
+    "gh-pages": "^6.3.0",
     "solid-js": "^1.9.9"
   }
 }
